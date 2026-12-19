@@ -1,0 +1,140 @@
+# ==========================================
+# Operating System
+# ==========================================
+
+# Windows
+Thumbs.db
+Thumbs.db:encryptable
+Desktop.ini
+$RECYCLE.BIN/
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+
+# Linux
+*~
+
+# ==========================================
+# IDEs and Editors
+# ==========================================
+
+# Visual Studio Code
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.example.json
+
+# JetBrains IDEs
+.idea/
+*.iml
+
+# Visual Studio
+.vs/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# ==========================================
+# Environment and Secrets
+# ==========================================
+
+.env
+.env.*
+!.env.example
+!.env.template
+
+*.pem
+*.key
+*.p12
+*.pfx
+secrets/
+credentials/
+.local/
+
+# ==========================================
+# Dependencies
+# ==========================================
+
+# Node.js
+node_modules/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+ENV/
+
+# .NET
+bin/
+obj/
+
+# ==========================================
+# Build and Distribution
+# ==========================================
+
+dist/
+build/
+out/
+release/
+target/
+
+# ==========================================
+# Test and Coverage Results
+# ==========================================
+
+coverage/
+htmlcov/
+.nyc_output/
+test-results/
+playwright-report/
+
+# ==========================================
+# Logs and Temporary Files
+# ==========================================
+
+*.log
+logs/
+tmp/
+temp/
+*.tmp
+*.bak
+*.swp
+*.swo
+
+# ==========================================
+# Databases and Local Data
+# ==========================================
+
+*.sqlite
+*.sqlite3
+*.db
+*.db-journal
+
+# ==========================================
+# Generated Files
+# ==========================================
+
+*.generated.*
+*.min.js
+*.min.css
+
+# ==========================================
+# Local Tool State
+# ==========================================
+
+.DS_Store
+.terraform/
+.cache/
+.parcel-cache/
+.next/
+.nuxt/
+.svelte-kit/
+.angular/
