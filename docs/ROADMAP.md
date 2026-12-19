@@ -19,14 +19,14 @@ The roadmap represents the current plan, not an implementation authorization.
 
 **Current Focus:**
 
-[Describe the main focus of the current development phase.]
+[Describe the main focus of the current development stage.]
 
 **Last Updated:** [YYYY-MM-DD]
 
 ## 3. Development Stages
 
-| Stage                       | Description                                      | Status                         |
-| --------------------------- | ------------------------------------------------ | ------------------------------ |
+| Stage                        | Description                                      | Status                         |
+| ---------------------------- | ------------------------------------------------ | ------------------------------ |
 | Stage S1 – Foundation        | Basic project structure and technical foundation | [Planned / In Progress / Done] |
 | Stage S2 – Core Features     | Implementation of essential functionality        | [Planned / In Progress / Done] |
 | Stage S3 – Extended Features | Additional functionality and improvements        | [Planned / In Progress / Done] |
