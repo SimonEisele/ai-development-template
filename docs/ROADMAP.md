@@ -15,7 +15,7 @@ The roadmap represents the current plan, not an implementation authorization.
 
 ## 2. Current Project Status
 
-**Current Phase:** [Planning / Foundation / Development / Testing / Release / Maintenance]
+**Current Stage:** [Planning / Foundation / Development / Testing / Release / Maintenance]
 
 **Current Focus:**
 
@@ -23,17 +23,17 @@ The roadmap represents the current plan, not an implementation authorization.
 
 **Last Updated:** [YYYY-MM-DD]
 
-## 3. Development Phases
+## 3. Development Stages
 
-| Phase                       | Description                                      | Status                         |
+| Stage                       | Description                                      | Status                         |
 | --------------------------- | ------------------------------------------------ | ------------------------------ |
-| Phase 1 – Foundation        | Basic project structure and technical foundation | [Planned / In Progress / Done] |
-| Phase 2 – Core Features     | Implementation of essential functionality        | [Planned / In Progress / Done] |
-| Phase 3 – Extended Features | Additional functionality and improvements        | [Planned / In Progress / Done] |
-| Phase 4 – Stabilization     | Testing, optimization, and bug fixing            | [Planned / In Progress / Done] |
-| Phase 5 – Release           | Deployment and release preparation               | [Planned / In Progress / Done] |
+| Stage S1 – Foundation        | Basic project structure and technical foundation | [Planned / In Progress / Done] |
+| Stage S2 – Core Features     | Implementation of essential functionality        | [Planned / In Progress / Done] |
+| Stage S3 – Extended Features | Additional functionality and improvements        | [Planned / In Progress / Done] |
+| Stage S4 – Stabilization     | Testing, optimization, and bug fixing            | [Planned / In Progress / Done] |
+| Stage S5 – Release           | Deployment and release preparation               | [Planned / In Progress / Done] |
 
-Adapt these phases to the actual project.
+Adapt these stages to the actual project. They are called stages to avoid confusion with the seven workflow phases in `docs/AI_WORKFLOW.md`.
 
 ## 4. Milestones
 

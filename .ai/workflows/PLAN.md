@@ -55,7 +55,7 @@ Provide an explicit list of expected file operations:
 - Name affected interfaces.
 - Mention when additional files may become necessary.
 
-The list defines the expected implementation scope. The approved plan itself will be stored as `docs/plans/YYYY-MM-DD-<topic>.md`; it does not need to be listed.
+The list defines the expected implementation scope. The approved plan itself will be stored as `docs/plans/YYYY-MM-DD-<topic>.md` (or in the pull request description, see `AGENTS.md`, section 6); it does not need to be listed.
 
 ## 6. Dependencies, Risks and Hard Constraints
 

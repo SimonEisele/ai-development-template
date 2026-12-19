@@ -26,7 +26,7 @@ Do not assume that implementation is correct simply because it was completed suc
 Before starting the review:
 
 - [ ] The implementation phase has been completed.
-- [ ] The approved implementation plan is available (`docs/plans/`), including which items were approved.
+- [ ] The approved implementation plan is available (`docs/plans/` or the pull request description), including which items were approved.
 - [ ] The actual changes can be inspected.
 - [ ] Relevant project documentation has been reviewed.
 

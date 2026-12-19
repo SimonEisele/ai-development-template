@@ -8,7 +8,7 @@ The goal is to transform the generic template into a project-specific developmen
 
 Project initialization is a documentation and configuration task. It does not automatically authorize implementation of application features.
 
-The steps of this workflow are numbered I1–I7. They are not the seven development phases of `docs/AI_WORKFLOW.md`. The rules of `AGENTS.md` apply unchanged: steps I1–I4 make no file changes, the plan from step I3 uses numbered items and a Git scope (`.ai/workflows/PLAN.md`), and it is stored in `docs/plans/` after approval.
+The steps of this workflow are numbered I1–I7. They are not the seven development phases of `docs/AI_WORKFLOW.md`. The rules of `AGENTS.md` apply unchanged: steps I1–I4 make no file changes, the plan from step I3 uses numbered items and a Git scope (`.ai/workflows/PLAN.md`), and it is stored in `docs/plans/` after approval. During initialization, remove the template-only note from `docs/plans/README.md` so that the new project stores its plans as files (unless the owner decides otherwise).
 
 ## 2. Initialization Principles
 

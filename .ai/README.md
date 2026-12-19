@@ -35,10 +35,10 @@ Project-specific extensions must not weaken the rules in `AGENTS.md`.
 | Information                     | Location                        |
 | ------------------------------- | ------------------------------- |
 | Individual tasks                | GitHub Issues                   |
-| Approved plans                  | `docs/plans/`                   |
+| Approved plans                  | `docs/plans/` (or the pull request description, see `docs/plans/README.md`) |
 | Project knowledge               | `docs/`                         |
 | Architecture decisions          | `docs/decisions/`               |
 | AI workflows and templates      | `.ai/`                          |
 | Development history             | Git history and pull requests   |
 
-Do not rely on conversation history as the only record of important decisions. Plans are recorded in `docs/plans/` once approved (`AGENTS.md`, section 6).
+Do not rely on conversation history as the only record of important decisions. Plans are recorded once approved (`AGENTS.md`, section 6).

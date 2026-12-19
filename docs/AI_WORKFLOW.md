@@ -37,7 +37,7 @@ Setting up a new project from this template uses `INITIALIZE_PROJECT.md`. Its st
 
 1. **Phases 1–3:** The plan is created and presented outside the repository (conversation or issue comment).
 2. **Phase 4:** The owner approves the whole plan or named items (for example "Approved: A1–A3, B2").
-3. **Phase 5, first step:** The approved plan is stored in `docs/plans/` with an approval note.
+3. **Phase 5, first step:** The approved plan is stored in `docs/plans/` with an approval note, or in the pull request description if the repository keeps no plan files.
 4. **Phases 5–7:** Implementation, commits and pushes follow the plan's Git scope. The pull request references the stored plan.
 
 Details: `AGENTS.md`, sections 6 and 8.

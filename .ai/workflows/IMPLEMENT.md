@@ -37,6 +37,8 @@ Approval: [who], [date], [approved items, e.g. "all" or "A1–A3, B2"]
 Git scope: [branch], [commits/push included?], [pull request included?]
 ```
 
+If the repository keeps no plan files (`docs/plans/README.md`), put the approved plan with this note into the pull request description instead (`AGENTS.md`, section 6).
+
 Only implement the approved items. Mark items that were not approved as such in the stored plan.
 
 ## 5. Follow the Approved Plan

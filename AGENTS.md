@@ -125,6 +125,7 @@ Plan items are numbered: a letter per section or package and a number per item (
 
 - **Before approval**, a plan exists only outside the repository: in the conversation, or as a comment on the related GitHub issue if commenting is approved (see section 10). Writing a plan, task document or ADR with status "Proposed" into the repository before approval is a file change and is not permitted.
 - **After approval**, the first implementation step stores the approved plan in `docs/plans/YYYY-MM-DD-<topic>.md`, including an approval note (who approved, when, which items). It is committed together with the implementation.
+- **Exception:** If `docs/plans/README.md` states that the repository keeps no plan files (for example a template repository), the approved plan and its approval note are put into the pull request description instead.
 - An ADR drafted during planning is part of the plan. The ADR file is created after approval.
 
 ---

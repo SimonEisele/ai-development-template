@@ -14,6 +14,8 @@ Related to #[Issue Number]
 
 Stored plan: `docs/plans/[YYYY-MM-DD-topic].md`
 
+[Or, if the repository keeps no plan files: paste the approved plan with its approval note here.]
+
 Approved items: [all / A1–A3, B2 …]
 
 ## 4. Motivation

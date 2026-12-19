@@ -78,7 +78,7 @@ Typical lifecycle of a backlog item:
 8. In Progress – Implementation is underway.
 9. Done – Implementation and verification are complete.
 
-The detailed workflow is defined in `docs/AI_WORKFLOW.md`.
+The workflow is described in `docs/AI_WORKFLOW.md`; the rules are defined in `AGENTS.md`.
 
 ## 8. Approval Policy
 
@@ -86,7 +86,7 @@ Backlog entries are not implementation authorizations.
 
 The AI agent must never start implementation solely because an item exists in this document or has a high priority.
 
-Every task must follow the approval process defined in `docs/AI_WORKFLOW.md`.
+Every task must follow the approval process defined in `AGENTS.md`, section 5.
 
 ## 9. Maintenance
 

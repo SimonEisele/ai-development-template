@@ -1,5 +1,7 @@
 # Approved Plans
 
+> **Template repository:** This template keeps no plan files, so that they are not copied into new projects. Approved plans for changes to the template are put into the pull request description instead (`AGENTS.md`, section 6). Remove this note during project initialization.
+
 This directory contains implementation plans **after** the project owner has approved them (`AGENTS.md`, section 6).
 
 - Before approval, a plan exists only in the conversation or as an issue comment. Do not create files here before approval.
@@ -7,7 +9,7 @@ This directory contains implementation plans **after** the project owner has app
 
 ## File Names
 
-`YYYY-MM-DD-<topic>.md`, where the date is the approval date, for example `2026-12-19-template-improvements.md`.
+`YYYY-MM-DD-<topic>.md`, where the date is the approval date, for example `2027-01-15-user-login.md`.
 
 ## Required Header
 
