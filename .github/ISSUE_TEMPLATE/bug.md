@@ -72,19 +72,6 @@ Remove passwords, API keys, tokens, personal data, and other sensitive informati
 
 ## AI Agent Instructions
 
-When analyzing this bug:
+Follow `AGENTS.md` and `docs/AI_WORKFLOW.md`. Creating or assigning this issue does not authorize implementation.
 
-1. Reproduce the issue if possible.
-2. Inspect relevant code, logs, and documentation.
-3. Identify the likely root cause.
-4. Distinguish confirmed facts from assumptions.
-5. Consider possible side effects of a fix.
-6. Prepare a concrete fix plan.
-7. Define appropriate regression tests.
-8. Present the findings and plan for approval.
-
-Do not modify code or configuration before explicit approval.
-
-Do not hide symptoms through superficial workarounds when the underlying cause can be addressed.
-
-Follow `docs/AI_WORKFLOW.md` and `AGENTS.md`.
+For bugs in particular: reproduce the issue if possible, address the root cause instead of the symptom, and include a regression test in the plan.

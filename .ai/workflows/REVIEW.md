@@ -15,6 +15,8 @@ The purpose is to identify:
 - Missing or insufficient tests.
 - Documentation gaps.
 
+This workflow covers phase 6 (see `docs/AI_WORKFLOW.md`). File changes are limited to approved corrections (section 13).
+
 The review must be evidence-based and objective.
 
 Do not assume that implementation is correct simply because it was completed successfully.
@@ -24,7 +26,7 @@ Do not assume that implementation is correct simply because it was completed suc
 Before starting the review:
 
 - [ ] The implementation phase has been completed.
-- [ ] The approved implementation plan is available.
+- [ ] The approved implementation plan is available (`docs/plans/`), including which items were approved.
 - [ ] The actual changes can be inspected.
 - [ ] Relevant project documentation has been reviewed.
 
@@ -56,7 +58,7 @@ Verify that the implementation matches the approved scope.
 
 Check:
 
-- Were all approved requirements implemented?
+- Were all approved plan items implemented, and only those?
 - Were acceptance criteria fulfilled?
 - Were only approved files and components changed?
 - Were additional dependencies introduced?
@@ -149,7 +151,7 @@ Execute relevant tests when possible.
 Clearly distinguish between:
 - Tests that were executed and passed.
 - Tests that were executed and failed.
-- Tests that could not be executed.
+- Tests that could not be executed, including "Not executed (environment)" for checks that must run on another machine or platform, with instructions for the owner.
 - Tests that were not applicable.
 
 Never claim that a test passed without actually executing it.

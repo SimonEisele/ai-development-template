@@ -8,6 +8,8 @@ The goal is to transform the generic template into a project-specific developmen
 
 Project initialization is a documentation and configuration task. It does not automatically authorize implementation of application features.
 
+The steps of this workflow are numbered I1–I7. They are not the seven development phases of `docs/AI_WORKFLOW.md`. The rules of `AGENTS.md` apply unchanged: steps I1–I4 make no file changes, the plan from step I3 uses numbered items and a Git scope (`.ai/workflows/PLAN.md`), and it is stored in `docs/plans/` after approval.
+
 ## 2. Initialization Principles
 
 The AI agent must:
@@ -21,7 +23,7 @@ The AI agent must:
 - Keep the initialization process transparent.
 - Obtain approval before making changes.
 
-## 3. Phase 1 – Repository Inspection
+## 3. Step I1 – Repository Inspection
 
 Inspect the complete repository and identify:
 
@@ -44,10 +46,13 @@ Read at least:
 - `docs/AI_WORKFLOW.md`
 - `docs/ROADMAP.md`
 - `docs/BACKLOG.md`
+- The project brief, if the owner has provided one (see step I2)
 
 Do not overwrite existing project information.
 
-## 4. Phase 2 – Project Understanding
+## 4. Step I2 – Project Understanding
+
+Start from the project brief (`.ai/templates/PROJECT_BRIEF.md`). The owner fills it in before initialization and provides it in the conversation or as a GitHub issue. If no brief exists, ask the owner to fill one in, or collect the same information by asking.
 
 Determine the following information:
 
@@ -69,6 +74,18 @@ Determine the following information:
 - External services and integrations
 - Database and data storage requirements
 
+### Languages
+
+- Language for communication with the owner
+- Language for documentation
+- Language for code, identifiers and comments
+- Language for commit messages and pull requests
+
+### Hard Constraints and Execution Environments
+
+- Hard constraints / safety rules (things that must never happen)
+- Which parts can run in the agent's environment and which only on the owner's machine or a specific platform
+
 ### Development Context
 
 - Existing implementation or greenfield project
@@ -83,7 +100,7 @@ Collect all information that is missing, ambiguous, or requires a decision.
 
 Do not silently make important assumptions.
 
-## 5. Phase 3 – Initialization Plan
+## 5. Step I3 – Initialization Plan
 
 Create an initialization plan before modifying files.
 
@@ -105,7 +122,7 @@ Clearly distinguish between:
 - Recommended improvements.
 - Optional future enhancements.
 
-## 6. Phase 4 – Approval
+## 6. Step I4 – Approval
 
 Present the initialization plan to the project owner.
 
@@ -123,7 +140,7 @@ Approval of project initialization does not authorize:
 
 If additional decisions become necessary, stop and request approval.
 
-## 7. Phase 5 – Project Documentation
+## 7. Step I5 – Project Documentation
 
 After approval, initialize the project documentation.
 
@@ -150,6 +167,7 @@ Document:
 - Requirements.
 - Main features.
 - Constraints.
+- Hard constraints / safety rules (section "Hard Constraints / Safety Rules").
 - Terminology.
 - Open questions.
 
@@ -167,6 +185,16 @@ Keep universal guidelines.
 
 Add or reference technology-specific guidelines where necessary.
 
+Fill in the sections "Languages" and "Execution Environments".
+
+### docs/modules/
+
+Create `docs/modules/` only if the project has modules that need their own documentation.
+
+### src/ and tests/
+
+Create source and test directories according to the chosen technology. The names `src/` and `tests/` in `README.md` are conventions, not requirements.
+
 ### docs/ROADMAP.md
 
 Create an initial roadmap based on confirmed goals and priorities.
@@ -181,20 +209,20 @@ Use GitHub Issues as the source of truth for individual actionable tasks.
 
 ### CLAUDE.md and AGENTS.md
 
-Preserve all universal agent rules.
+Do not copy rules between these files: `AGENTS.md` remains the single source of rules, `CLAUDE.md` only adds Claude-specific notes.
 
 Add project-specific instructions only where necessary.
 
 Do not weaken or override approval requirements.
 
-## 8. Phase 6 – Technical Initialization
+## 8. Step I6 – Technical Initialization
 
 Depending on the project, identify whether additional configuration is required.
 
 Examples:
 
 - Technology-specific `.gitignore` rules.
-- Dependency management.
+- Dependency management (declaring and installing dependencies are separate plan items, `AGENTS.md`, section 9).
 - Build configuration.
 - Test configuration.
 - Formatting and linting.
@@ -206,7 +234,7 @@ Do not introduce unnecessary tools or dependencies.
 
 Explain all proposed technical changes and obtain approval before applying them.
 
-## 9. Phase 7 – Verification
+## 9. Step I7 – Verification
 
 After initialization:
 

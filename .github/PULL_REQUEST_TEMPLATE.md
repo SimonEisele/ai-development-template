@@ -10,11 +10,17 @@ Closes #[Issue Number]
 
 Related to #[Issue Number]
 
-## 3. Motivation
+## 3. Approved Plan
+
+Stored plan: `docs/plans/[YYYY-MM-DD-topic].md`
+
+Approved items: [all / A1–A3, B2 …]
+
+## 4. Motivation
 
 [Explain why these changes are necessary.]
 
-## 4. Changes Made
+## 5. Changes Made
 
 ### Added
 
@@ -28,11 +34,11 @@ Related to #[Issue Number]
 
 - [Removed functionality or files]
 
-## 5. Implementation Details
+## 6. Implementation Details
 
 [Describe important technical decisions, affected components, and relevant implementation details.]
 
-## 6. Testing and Verification
+## 7. Testing and Verification
 
 ### Tests Performed
 
@@ -51,18 +57,18 @@ Related to #[Issue Number]
 
 [List remaining issues or write "None".]
 
-## 7. Screenshots / Examples
+## 8. Screenshots / Examples
 
 [Add screenshots, diagrams, or other evidence where relevant.]
 
-## 8. Documentation
+## 9. Documentation
 
 - [ ] Documentation updated where necessary.
 - [ ] Architecture documentation updated if required.
 - [ ] ADR created or updated if required.
 - [ ] No documentation changes required.
 
-## 9. Review Checklist
+## 10. Review Checklist
 
 - [ ] Changes match the approved implementation plan.
 - [ ] No unrelated changes were introduced.
@@ -74,7 +80,7 @@ Related to #[Issue Number]
 - [ ] Tests and verification were performed honestly.
 - [ ] Remaining limitations are documented.
 
-## 10. AI Agent Report
+## 11. AI Agent Report
 
 **Implementation Plan Approved:** [Yes / No]
 

@@ -1,5 +1,7 @@
 # Task: [TASK TITLE]
 
+> Use this template as the body of a GitHub issue or in the conversation. Sections 8 and 9 are filled in during analysis and planning and therefore stay outside the repository until the plan is approved. After approval, the plan is stored in `docs/plans/` (`AGENTS.md`, section 6).
+
 ## 1. Task Information
 
 | Field        | Value                                                                                                                         |
@@ -108,7 +110,9 @@ The task is considered complete when:
 | Plan Status    | [Not Submitted / Awaiting Approval / Approved / Rejected] |
 | Approved By    | [Project owner / Pending]                                 |
 | Approval Date  | [YYYY-MM-DD / Pending]                                    |
-| Approved Scope | [Summary of approved work]                                |
+| Approved Scope | [Approved plan items, e.g. "all" or "A1–A3, B2"]          |
+| Git Scope      | [Branch; commits/push included?; pull request included?]  |
+| Stored Plan    | [docs/plans/YYYY-MM-DD-topic.md]                          |
 
 **Important:** The AI agent must not begin implementation before explicit approval of the implementation plan.
 

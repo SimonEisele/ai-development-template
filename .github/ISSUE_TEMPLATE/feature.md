@@ -74,16 +74,4 @@ Acceptance criteria should be specific and verifiable.
 
 ## AI Agent Instructions
 
-When working on this issue:
-
-1. Analyze the existing codebase and relevant documentation.
-2. Identify affected components and dependencies.
-3. Clarify missing or ambiguous requirements.
-4. Prepare a concrete implementation plan.
-5. Identify risks and testing requirements.
-6. Present the plan for review.
-7. Wait for explicit approval before making any changes.
-
-Creating or assigning this issue does not authorize implementation.
-
-Follow `docs/AI_WORKFLOW.md` and `AGENTS.md`.
+Follow `AGENTS.md` and `docs/AI_WORKFLOW.md`. Creating or assigning this issue does not authorize implementation.

@@ -181,7 +181,7 @@ Before proposing a new dependency:
 4. Consider security and compatibility.
 5. Explain why the dependency is necessary.
 
-Installing, removing, or upgrading dependencies requires explicit project owner approval.
+Declaring, installing, removing, or upgrading dependencies requires explicit project owner approval. `AGENTS.md`, section 9, defines how declaring and installing are approved.
 
 Avoid unnecessary dependency updates during unrelated tasks.
 
@@ -206,7 +206,41 @@ Changes to deployment or environment configuration require appropriate approval.
 
 ---
 
-## 10. Testing
+## 10. Languages
+
+The project uses the following languages. They are set during project initialization (`.ai/workflows/INITIALIZE_PROJECT.md`, step I2).
+
+| Purpose                           | Language                                 |
+| --------------------------------- | ---------------------------------------- |
+| Communication with the owner      | [Same language as the owner]             |
+| Documentation in `docs/`          | [English, until initialization decides]  |
+| Code, identifiers and comments    | [English, until initialization decides]  |
+| Commit messages and pull requests | [English, until initialization decides]  |
+
+Do not mix languages within one document or one code base without a reason.
+
+---
+
+## 11. Execution Environments
+
+Not every check can run everywhere. AI agents often work in a container (for example a Linux cloud environment) that cannot reach platform-bound software, hardware, local services or accounts.
+
+Document where each part of the project can run:
+
+| Part / check            | Agent environment | Owner's machine | Notes |
+| ----------------------- | ----------------- | --------------- | ----- |
+| [e.g. Unit tests]       | [Yes / No]        | [Yes / No]      |       |
+| [e.g. Integration test] | [Yes / No]        | [Yes / No]      |       |
+
+Guidelines:
+
+- Keep platform-bound code behind clear interfaces so that most logic can be tested without the platform (for example with mocks or fakes).
+- Plans state where each check runs (`.ai/workflows/PLAN.md`, section 7).
+- Checks that the agent cannot run are reported as "Not executed (environment)" with instructions for the owner (`AGENTS.md`, section 11).
+
+---
+
+## 12. Testing
 
 Testing should be integrated into development from the beginning.
 
@@ -237,7 +271,7 @@ The testing strategy must reflect the project's complexity and risk.
 
 ---
 
-## 11. Performance
+## 13. Performance
 
 Performance should be considered without introducing premature optimization.
 
@@ -254,7 +288,7 @@ Do not sacrifice maintainability for speculative performance improvements.
 
 ---
 
-## 12. Security
+## 14. Security
 
 Security must be considered throughout development.
 
@@ -275,7 +309,7 @@ Never introduce security shortcuts to simplify implementation.
 
 ---
 
-## 13. Refactoring
+## 15. Refactoring
 
 Refactoring should improve code quality without unintentionally changing existing behavior.
 
@@ -299,7 +333,7 @@ Do not refactor code merely because another style is preferred.
 
 ---
 
-## 14. User Interface and Design Consistency
+## 16. User Interface and Design Consistency
 
 For projects with graphical user interfaces:
 
@@ -317,7 +351,7 @@ Project-specific design rules belong in dedicated documentation such as `DESIGN_
 
 ---
 
-## 15. External Interfaces and Integrations
+## 17. External Interfaces and Integrations
 
 When working with APIs, databases, external services, or hardware interfaces:
 
@@ -333,7 +367,7 @@ Changes to public interfaces or external integrations require explicit approval.
 
 ---
 
-## 16. Code Review Standards
+## 18. Code Review Standards
 
 Before presenting changes for review, inspect the implementation for:
 
@@ -354,7 +388,7 @@ The final implementation must remain consistent with the approved plan.
 
 ---
 
-## 17. Technology-Specific Guidelines
+## 19. Technology-Specific Guidelines
 
 These general guidelines are supplemented by project-specific standards.
 
@@ -373,7 +407,7 @@ Do not assume that a technology or framework is used unless it is established by
 
 ---
 
-## 18. Final Principle
+## 20. Final Principle
 
 Good software is not defined by the amount of code written.
 

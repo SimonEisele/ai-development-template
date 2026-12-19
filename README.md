@@ -48,11 +48,17 @@ No implementation may begin before explicit approval of the implementation plan.
 .github/       GitHub templates and automation
 .ai/           AI workflows and reusable templates
 docs/          Project documentation and planning
-src/           Application source code (created during project initialization)
-tests/         Automated tests (created during project initialization)
-CLAUDE.md      Claude-specific project instructions
-AGENTS.md      General AI agent instructions
+CLAUDE.md      Claude-specific notes (imports AGENTS.md)
+AGENTS.md      Rules for all AI agents (single source of truth)
 README.md      Repository overview
+```
+
+Not part of the template, created during project initialization if needed:
+
+```text
+src/           Application source code (name depends on the technology)
+tests/         Automated tests (name depends on the technology)
+docs/modules/  Module documentation
 ```
 
 Project-specific directories and documentation may be added as required.
@@ -72,7 +78,8 @@ The `docs/` directory contains the central project documentation.
 | ROADMAP.md                | Planned development milestones        |
 | BACKLOG.md                | Open tasks and future improvements    |
 | decisions/                | Architecture Decision Records         |
-| modules/                  | Module docs (added at initialization) |
+| plans/                    | Approved implementation plans         |
+| modules/                  | Module docs (optional, see above)     |
 
 Additional guidelines may be added depending on the project type.
 
@@ -100,12 +107,14 @@ The project owner retains final authority over implementation decisions and merg
 When using this repository as a template:
 
 1. Create a new repository from the template.
-2. Define the project purpose and scope.
+2. Fill in the project brief (`.ai/templates/PROJECT_BRIEF.md`) and give it to the agent.
 3. Configure the project-specific documentation.
 4. Define the technical architecture.
 5. Select the relevant development guidelines.
 6. Configure the AI agent instructions.
 7. Establish the initial roadmap and backlog.
+
+The agent follows `.ai/workflows/INITIALIZE_PROJECT.md` for these steps.
 
 The universal development workflow remains consistent across projects.
 

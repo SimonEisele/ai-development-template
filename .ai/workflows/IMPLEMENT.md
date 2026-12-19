@@ -4,7 +4,7 @@
 
 Implement an explicitly approved development plan while maintaining code quality, project consistency, and scope control.
 
-Implementation is only permitted after explicit approval from the project owner.
+This workflow covers phases 5 and 7 (see `docs/AI_WORKFLOW.md`). Implementation is only permitted after explicit approval of the plan or of named plan items (`AGENTS.md`, section 5).
 
 ## 2. Prerequisites
 
@@ -12,8 +12,8 @@ Before implementation begins, verify:
 
 - [ ] A task analysis has been completed.
 - [ ] An implementation plan has been presented.
-- [ ] The project owner has explicitly approved the plan.
-- [ ] The approved scope is clearly documented.
+- [ ] The project owner has explicitly approved the plan or named plan items.
+- [ ] It is clear which items are approved and what the Git scope is.
 - [ ] Relevant project instructions and guidelines have been reviewed.
 
 If approval is missing or ambiguous, do not implement anything.
@@ -22,59 +22,34 @@ If approval is missing or ambiguous, do not implement anything.
 
 Before changing files:
 
-1. Inspect the current Git branch.
-2. Inspect the working tree and existing uncommitted changes.
-3. Verify the current project structure.
-4. Review relevant files again if necessary.
-5. Confirm that the implementation matches the approved plan.
-
-Never overwrite, discard, or modify unrelated user changes.
-
-Do not perform destructive Git operations.
+1. Inspect the current Git branch and working tree (`AGENTS.md`, section 8).
+2. Verify the current project structure and review relevant files again if necessary.
+3. Confirm that the implementation matches the approved plan.
 
 If the current branch or working tree creates a risk, stop and inform the project owner.
 
-## 4. Follow the Approved Plan
+## 4. Store the Approved Plan
 
-Implement only the approved scope.
+As the first implementation step, store the approved plan as `docs/plans/YYYY-MM-DD-<topic>.md` (`AGENTS.md`, section 6). Add an approval note at the top:
 
-Rules:
+```text
+Approval: [who], [date], [approved items, e.g. "all" or "A1–A3, B2"]
+Git scope: [branch], [commits/push included?], [pull request included?]
+```
 
-- Follow the agreed implementation steps.
-- Use existing project conventions and architecture.
-- Reuse existing functionality where appropriate.
-- Keep changes focused and maintainable.
-- Avoid unnecessary abstractions and complexity.
-- Preserve existing functionality unless explicitly approved otherwise.
-- Do not introduce unrelated refactoring.
-- Do not silently change requirements.
+Only implement the approved items. Mark items that were not approved as such in the stored plan.
 
-The approved plan is the implementation boundary.
+## 5. Follow the Approved Plan
 
-## 5. File and Dependency Changes
+The approved plan items are the implementation boundary. Scope rules: `AGENTS.md`, section 7.
 
-Only create, modify, or delete files that are included in the approved plan.
+## 6. File and Dependency Changes
 
-If additional files become necessary:
+Only create, modify or delete files that the approved plan lists. If additional files, dependencies, configuration, interfaces, schemas or architectural changes become necessary, stop, explain why and what the impact is, and request approval for the extension.
 
-1. Stop before making the additional changes.
-2. Explain why they are needed.
-3. Describe the expected impact.
-4. Request approval for the scope extension.
+Declaring and installing dependencies follows `AGENTS.md`, section 9.
 
-The same applies to:
-
-- New libraries or dependencies.
-- Framework changes.
-- Database schema changes.
-- API changes.
-- Configuration changes.
-- Architectural changes.
-- Changes to build or deployment processes.
-
-Do not install or introduce dependencies without approval.
-
-## 6. Implementation Strategy
+## 7. Implementation Strategy
 
 Implement changes in logical increments.
 
@@ -88,7 +63,7 @@ For each increment:
 
 Avoid making large, unrelated batches of changes.
 
-## 7. Code Quality
+## 8. Code Quality
 
 All implementation work must follow:
 
@@ -108,24 +83,11 @@ Pay particular attention to:
 - Performance.
 - Appropriate testing.
 
-## 8. Handling Unexpected Situations
+## 9. Handling Unexpected Situations
 
-Stop and request guidance if:
+If the plan cannot be implemented as expected, assumptions prove wrong or the scope would be exceeded, stop, explain the situation and propose an updated plan (`AGENTS.md`, sections 5 and 7). Do not independently redefine the task.
 
-- The approved plan cannot be implemented as expected.
-- Important assumptions prove incorrect.
-- Existing code behaves differently than expected.
-- A significant architectural issue is discovered.
-- Additional functionality appears necessary.
-- A new dependency is required.
-- A change could cause significant regressions.
-- The implementation would exceed the approved scope.
-
-Explain the situation and propose an updated plan.
-
-Do not independently redefine the task.
-
-## 9. Documentation
+## 10. Documentation
 
 Update relevant documentation when required by the approved plan.
 
@@ -142,21 +104,15 @@ Documentation must describe the actual implemented state.
 
 Do not mark planned or incomplete functionality as completed.
 
-## 10. Git and Version Control
+## 11. Git and Version Control
 
-Follow the repository's Git rules.
+Follow `AGENTS.md`, section 8, and the Git scope of the approved plan:
 
-- Work on an appropriate feature or fix branch.
-- Never force-push.
-- Never rewrite shared Git history.
-- Never merge into the main branch without explicit approval.
-- Do not commit or push without explicit approval.
-- Preserve existing user changes.
-- Keep changes focused and reviewable.
+- Commit, push and open a pull request only as far as the Git scope includes them.
+- In ephemeral environments, push regularly if the Git scope allows it. If it does not, warn the owner before the session ends.
+- Never merge without separate approval.
 
-Creating commits, pushing branches, opening Pull Requests, and merging require the corresponding explicit authorization.
-
-## 11. Implementation Completion
+## 12. Implementation Completion
 
 After implementation:
 
@@ -170,17 +126,17 @@ After implementation:
 
 Do not declare implementation complete merely because the code has been written.
 
-## 12. Implementation Report
+## 13. Completion Report
 
-Present the result using this structure:
+This is the only definition of the completion report. Use it after implementation (phase 5) and again, updated, at closure (phase 7).
 
 ### A. Summary
 
-What was implemented?
+What was implemented? Which plan items were approved and which were implemented?
 
 ### B. Files Changed
 
-List created, modified, and deleted files.
+List created, modified and deleted files, including the stored plan in `docs/plans/`.
 
 ### C. Implementation Details
 
@@ -190,29 +146,36 @@ Explain important technical changes.
 
 Describe deviations or state that none occurred.
 
-### E. Tests and Verification
+### E. Verification
 
-List executed tests and their actual results.
+List executed checks and their actual results, using these statuses:
 
-Distinguish between:
 - Passed
 - Failed
-- Not executed
+- Not executed (with reason; "Not executed (environment)" plus instructions for the owner if the check must run elsewhere)
 - Not applicable
 
-### F. Remaining Issues
+### F. Acceptance Criteria
 
-List known limitations, unresolved problems, or follow-up tasks.
+Status of each acceptance criterion from the plan.
 
 ### G. Documentation
 
 List updated documentation and ADRs.
 
-### H. Next Step
+### H. Open Issues
+
+List known limitations, unresolved problems or follow-up tasks.
+
+### I. Git Status
+
+Current branch, working tree status, commits, pushes and pull request.
+
+### J. Next Step
 
 Recommend the appropriate verification and review steps.
 
-## 13. Next Step
+## 14. Next Step
 
 After implementation, proceed to:
 

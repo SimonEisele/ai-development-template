@@ -11,24 +11,11 @@ The purpose is to understand:
 - What dependencies and risks exist.
 - Whether the requirements are sufficiently clear.
 
-This workflow is analysis only.
-
-**Do not modify, create, or delete project files during this phase.**
+This workflow covers phases 1 and 2 (see `docs/AI_WORKFLOW.md`). It is analysis only: no file changes (`AGENTS.md`, section 5).
 
 ## 2. Read Project Context
 
-Before analyzing the task, review the relevant project documentation:
-
-- `AGENTS.md`
-- `CLAUDE.md` (if applicable)
-- `README.md`
-- `docs/PROJECT_OVERVIEW.md`
-- `docs/ARCHITECTURE.md`
-- `docs/DEVELOPMENT_GUIDELINES.md`
-- `docs/AI_WORKFLOW.md`
-- Relevant ADRs in `docs/decisions/`
-
-Read additional documentation whenever it is relevant to the task.
+Read the project context as described in `AGENTS.md`, section 3, including the hard constraints in `docs/PROJECT_OVERVIEW.md`. Also read relevant ADRs in `docs/decisions/`.
 
 ## 3. Understand the Task
 
@@ -76,7 +63,8 @@ Evaluate the task with respect to:
 - Reliability and error handling.
 - Compatibility.
 - Existing conventions and patterns.
-- Testing requirements.
+- Testing requirements, and in which environment tests can run (`docs/DEVELOPMENT_GUIDELINES.md`, section "Execution Environments").
+- Hard constraints that the task could touch.
 
 Identify potential risks and alternative approaches where relevant.
 
@@ -129,6 +117,7 @@ Before completing the analysis, verify:
 - [ ] Dependencies were considered.
 - [ ] Risks and side effects were considered.
 - [ ] Ambiguities were identified.
+- [ ] Hard constraints were checked.
 - [ ] No files were modified.
 
 ## 8. Next Step
@@ -137,7 +126,5 @@ After presenting the analysis:
 
 1. Wait for feedback or clarification if necessary.
 2. If the task is sufficiently clear, proceed to the planning phase only when requested.
-3. Do not implement anything during analysis.
-4. Do not interpret a request to analyze as permission to implement.
 
 The next workflow is `.ai/workflows/PLAN.md`.

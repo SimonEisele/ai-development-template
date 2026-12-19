@@ -80,7 +80,18 @@ The project explicitly does not include:
 
 Changes to the project scope must be discussed and approved before implementation.
 
-## 7. Core Features
+## 7. Hard Constraints / Safety Rules
+
+Rules that must never be broken, regardless of any plan or approval (`AGENTS.md`, section 4). Only the project owner can change this section.
+
+| ID   | Constraint                                                     | Reason   |
+| ---- | -------------------------------------------------------------- | -------- |
+| HC-1 | [e.g. Never trade with real money; only use demo accounts.]    | [Reason] |
+| HC-2 | [e.g. Never write to the production database.]                 | [Reason] |
+
+If the project has no hard constraints, write "None defined" instead of deleting this section.
+
+## 8. Core Features
 
 | Feature     | Description   | Priority          | Status                     |
 | ----------- | ------------- | ----------------- | -------------------------- |
@@ -88,7 +99,7 @@ Changes to the project scope must be discussed and approved before implementatio
 | [Feature 2] | [Description] | [High/Medium/Low] | [Planned/In Progress/Done] |
 | [Feature 3] | [Description] | [High/Medium/Low] | [Planned/In Progress/Done] |
 
-## 8. Technical Context
+## 9. Technical Context
 
 ### Technology Stack
 
@@ -111,7 +122,7 @@ Detailed technical architecture is documented in `ARCHITECTURE.md`.
 - [Compatibility requirements]
 - [Other constraints]
 
-## 9. Project Priorities
+## 10. Project Priorities
 
 Current priorities:
 
@@ -121,7 +132,7 @@ Current priorities:
 
 The detailed development roadmap is maintained in `ROADMAP.md`.
 
-## 10. Terminology
+## 11. Terminology
 
 | Term   | Meaning       |
 | ------ | ------------- |
@@ -130,7 +141,7 @@ The detailed development roadmap is maintained in `ROADMAP.md`.
 
 Use consistent terminology throughout the project documentation and implementation.
 
-## 11. Open Questions
+## 12. Open Questions
 
 - [Question that still needs clarification]
 - [Unresolved requirement]
@@ -138,7 +149,7 @@ Use consistent terminology throughout the project documentation and implementati
 
 Open questions must be clarified before they become implementation assumptions.
 
-## 12. Maintenance
+## 13. Maintenance
 
 Update this document whenever fundamental project information changes, especially:
 
@@ -147,5 +158,6 @@ Update this document whenever fundamental project information changes, especiall
 - Target users
 - Core features
 - Technical constraints
+- Hard constraints
 
 The document should always reflect the currently approved project direction.

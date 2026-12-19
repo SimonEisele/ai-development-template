@@ -4,231 +4,134 @@
 
 Create a concrete and technically sound implementation plan based on a completed task analysis.
 
-The plan must be sufficiently detailed for the project owner to understand, evaluate, and approve the proposed changes.
+The plan must be detailed enough for the project owner to understand, evaluate and approve the proposed changes, completely or in parts.
 
-This workflow is planning only.
-
-**Do not modify, create, or delete project files during this phase.**
+This workflow covers phases 3 and 4 (see `docs/AI_WORKFLOW.md`). It is planning only: no file changes (`AGENTS.md`, section 5). The plan is presented in the conversation or, if approved, as an issue comment. It is stored in the repository only after approval (`AGENTS.md`, section 6).
 
 ## 2. Prerequisites
 
 Before creating the plan:
 
-- Complete the analysis phase.
-- Review the analysis findings.
+- Complete the analysis phase and review its findings.
 - Resolve relevant open questions.
-- Confirm that the task requirements are sufficiently clear.
-- Review applicable project documentation and architectural decisions.
+- Confirm that the requirements are sufficiently clear.
+- Check the hard constraints in `docs/PROJECT_OVERVIEW.md`.
+- Review applicable documentation and ADRs.
 
 If essential information is missing, request clarification before proceeding.
 
 ## 3. Define the Implementation Approach
 
-Determine the most suitable implementation approach.
+Determine the most suitable approach. Consider:
 
-Consider:
-
-- Existing project architecture.
-- Established coding patterns and conventions.
-- Reuse of existing components and functionality.
+- Existing architecture, patterns and conventions.
+- Reuse of existing components.
 - Simplicity and maintainability.
 - Dependencies and integration points.
-- Potential side effects.
-- Security and performance implications.
-
-Avoid unnecessary complexity and unrelated refactoring.
+- Side effects, security and performance.
 
 Where multiple reasonable approaches exist, briefly compare them and explain the recommendation.
 
-## 4. Define Implementation Steps
+## 4. Number the Plan Items
 
-Break the implementation into logical, manageable steps.
+Number every actionable item so the owner can approve parts of the plan:
 
-Each step should describe:
+- One letter per section or work package (A, B, C …).
+- One number per item within it (A1, A2, B1 …).
 
-- What needs to be changed.
-- Why the change is necessary.
-- Which files or components are affected.
-- Dependencies on previous steps.
-- How the result can be verified.
+Each item should describe what changes, why, which files are affected, dependencies on other items, and how the result is verified. Order items by their dependencies. Avoid vague items such as "improve the code".
 
-Order the steps according to their dependencies.
-
-Avoid vague tasks such as "improve the code" or "implement the feature".
+Large tasks should be split into packages that can be approved and delivered independently.
 
 ## 5. Identify File Changes
 
-Provide an explicit list of expected file operations.
+Provide an explicit list of expected file operations:
 
-| File        | Operation                | Planned Change |
-| ----------- | ------------------------ | -------------- |
-| [File path] | Create / Modify / Delete | [Description]  |
-| [File path] | Create / Modify / Delete | [Description]  |
+| File        | Operation                | Plan items | Planned change |
+| ----------- | ------------------------ | ---------- | -------------- |
+| [File path] | Create / Modify / Delete | [A1, B2]   | [Description]  |
 
-Important:
-
-- Identify all known affected files.
-- Explain why each change is necessary.
-- Identify potentially affected interfaces.
-- Do not modify unrelated files.
+- List all known affected files and explain why each change is necessary.
+- Name affected interfaces.
 - Mention when additional files may become necessary.
 
-The list defines the expected implementation scope.
+The list defines the expected implementation scope. The approved plan itself will be stored as `docs/plans/YYYY-MM-DD-<topic>.md`; it does not need to be listed.
 
-## 6. Dependencies and Risks
+## 6. Dependencies, Risks and Hard Constraints
 
-Document relevant considerations.
+- **Dependencies:** required components, tasks or libraries. New or changed packages must be named with their version constraint; installing them must be a separate item (`AGENTS.md`, section 9).
+- **Risks:** technical risks, regressions, compatibility concerns, and how they are mitigated.
+- **Hard constraints:** state which hard constraints are relevant and how the plan respects them.
 
-### Dependencies
+## 7. Testing Strategy
 
-- [Required components, libraries, systems, or tasks]
+For each relevant check (unit, integration, end-to-end, regression, manual, build, lint, static analysis, performance, security), describe:
 
-### Risks
+- What is tested and the expected result.
+- How it is executed.
+- **Where** it runs: agent environment, owner's local machine, or a specific platform (see `docs/DEVELOPMENT_GUIDELINES.md`, section "Execution Environments").
 
-- [Potential technical risk]
-- [Potential regression]
-- [Compatibility concern]
+Checks that the agent cannot run itself must be named as such, with instructions for the owner.
 
-### Mitigation
+## 8. Git Scope and External Actions
 
-[Explain how identified risks will be reduced or tested.]
+State the Git scope (`AGENTS.md`, section 8):
 
-## 7. Testing and Verification Plan
+- Working branch (use the name prescribed by the environment, if any).
+- Commits and pushes to that branch: included or not. In ephemeral environments, include them.
+- Opening a pull request: included or not.
+- Merging is never part of the plan approval.
 
-Define how the implementation will be verified.
+List any actions outside the repository as separate items, for example creating issues or labels (`AGENTS.md`, section 10).
 
-Consider applicable test levels:
+## 9. Plan Output
 
-- Unit tests
-- Integration tests
-- End-to-end tests
-- Regression tests
-- Manual testing
-- Build verification
-- Linting and static analysis
-- Performance or security checks
+Present the plan in this structure:
 
-For each relevant test, describe:
+1. **Objective** – What should be achieved?
+2. **Recommended Approach** – How and why?
+3. **Plan Items** – Numbered items (section 4).
+4. **Expected File Changes** – Table (section 5).
+5. **Dependencies, Risks and Hard Constraints** – (section 6).
+6. **Testing Strategy** – Including the execution environment (section 7).
+7. **Documentation Updates** – Only documents genuinely affected.
+8. **Acceptance Criteria** – Measurable conditions for completion.
+9. **Git Scope and External Actions** – (section 8).
+10. **Scope and Limitations** – What is included and excluded.
+11. **Estimated Complexity** – Small, Medium or Large, with the main factors.
 
-- What is being tested.
-- Expected result.
-- How the test will be executed.
+The plan sections are numbered 1–11. Plan items in section 3 use letters and numbers (A1, B2 …) so they cannot be confused with the sections.
 
-Do not claim that tests have passed before they have actually been executed.
-
-## 8. Documentation Plan
-
-Identify required documentation updates.
-
-Examples:
-
-- `docs/PROJECT_OVERVIEW.md`
-- `docs/ARCHITECTURE.md`
-- `docs/ROADMAP.md`
-- `docs/BACKLOG.md`
-- Relevant ADRs
-- Technical module documentation
-- README files
-
-Only update documentation that is genuinely affected by the task.
-
-## 9. Implementation Plan Output
-
-Present the complete plan in the following structure:
-
-### A. Objective
-
-What should be achieved?
-
-### B. Recommended Approach
-
-How should the task be implemented and why?
-
-### C. Implementation Steps
-
-Numbered sequence of concrete steps.
-
-### D. Expected File Changes
-
-List of files to create, modify, or delete.
-
-### E. Dependencies and Risks
-
-Relevant dependencies, risks, and mitigation strategies.
-
-### F. Testing Strategy
-
-Tests and verification criteria.
-
-### G. Documentation Updates
-
-Required documentation changes.
-
-### H. Scope and Limitations
-
-Explicitly state what is included and excluded.
-
-### I. Estimated Complexity
-
-Provide a qualitative estimate:
-
-- Small
-- Medium
-- Large
-
-Explain the main factors influencing the estimate.
-
-## 10. Approval Process
+## 10. Approval
 
 After presenting the plan:
 
-1. Wait for the project owner's review.
-2. Answer questions and incorporate requested changes.
-3. Revise the plan when necessary.
-4. Clearly identify the final proposed scope.
-5. Wait for explicit approval.
+1. Answer questions and revise the plan when requested.
+2. Clearly identify the final proposed scope.
+3. Wait for explicit approval (`AGENTS.md`, section 5).
 
-Valid approval must clearly authorize implementation of the presented plan.
+Valid approval examples:
 
-Examples:
+- "Plan approved."
+- "Approved: A1–A3, B2." (all other items are not approved)
 
-- "Plan approved. You may implement it."
-- "Approved, but only steps 1–3."
+Ambiguous feedback, questions and approval of the general direction do not constitute approval.
 
-Ambiguous feedback, requests for further explanation, and approval of the general project direction do not constitute implementation approval.
-
-## 11. Approval Boundaries
-
-Approval applies only to the documented implementation plan.
-
-If implementation requires:
-
-- Additional files outside the approved scope.
-- New dependencies.
-- Architectural changes.
-- Significant deviations from the plan.
-- Additional functionality.
-
-Stop and request approval before proceeding with those changes.
-
-## 12. Final Quality Check
+## 11. Final Quality Check
 
 Before requesting approval:
 
 - [ ] Analysis findings were incorporated.
-- [ ] Implementation approach is clearly explained.
-- [ ] Implementation steps are concrete.
+- [ ] Plan items are numbered and concrete.
 - [ ] Expected file changes are listed.
-- [ ] Dependencies and risks are documented.
-- [ ] Testing strategy is defined.
+- [ ] Dependencies, risks and hard constraints are documented.
+- [ ] The testing strategy names where each check runs.
 - [ ] Documentation updates are considered.
+- [ ] Acceptance criteria are measurable.
+- [ ] Git scope and external actions are stated.
 - [ ] Scope and exclusions are explicit.
 - [ ] No files were modified.
 
-## 13. Next Step
+## 12. Next Step
 
-Once the project owner explicitly approves the plan, proceed to:
-
-`.ai/workflows/IMPLEMENT.md`
-
-Do not start implementation before approval.
+Once the project owner approves the plan or named items, proceed to `.ai/workflows/IMPLEMENT.md`.
