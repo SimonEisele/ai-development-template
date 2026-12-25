@@ -1,97 +1,15 @@
-# Pull Request
+## What and why
 
-## 1. Summary
+[What does this pull request change, and why?]
 
-[Briefly describe what this Pull Request changes.]
+## Tests
 
-## 2. Related Issues
+[Which checks ran, and with what result? Name checks that could not be run.]
+
+## Risks
+
+[Possible side effects and open points, or "None".]
+
+## Related issue
 
 Closes #[Issue Number]
-
-Related to #[Issue Number]
-
-## 3. Motivation
-
-[Explain why these changes are necessary.]
-
-## 4. Changes Made
-
-### Added
-
-- [New functionality or files]
-
-### Changed
-
-- [Modified functionality or files]
-
-### Removed
-
-- [Removed functionality or files]
-
-## 5. Implementation Details
-
-[Describe important technical decisions, affected components, and relevant implementation details.]
-
-## 6. Testing and Verification
-
-### Tests Performed
-
-- [ ] Unit tests
-- [ ] Integration tests
-- [ ] End-to-end tests
-- [ ] Manual testing
-- [ ] Build verification
-- [ ] Linting / Static analysis
-
-### Test Results
-
-[Describe the results. Include relevant output or limitations.]
-
-### Known Issues
-
-[List remaining issues or write "None".]
-
-## 7. Screenshots / Examples
-
-[Add screenshots, diagrams, or other evidence where relevant.]
-
-## 8. Documentation
-
-- [ ] Documentation updated where necessary.
-- [ ] Architecture documentation updated if required.
-- [ ] ADR created or updated if required.
-- [ ] No documentation changes required.
-
-## 9. Review Checklist
-
-- [ ] Changes match the approved implementation plan.
-- [ ] No unrelated changes were introduced.
-- [ ] Existing functionality was preserved where required.
-- [ ] Error handling was considered.
-- [ ] Security implications were considered.
-- [ ] No secrets or credentials were committed.
-- [ ] Code follows project guidelines.
-- [ ] Tests and verification were performed honestly.
-- [ ] Remaining limitations are documented.
-
-## 10. AI Agent Report
-
-**Implementation Plan Approved:** [Yes / No]
-
-**Approved Scope Followed:** [Yes / No]
-
-**Additional Changes Required:** [None / Explanation]
-
-**Outstanding Risks:** [None / Explanation]
-
----
-
-## Review and Merge
-
-This Pull Request must be reviewed before merging.
-
-The project owner is responsible for approving the final changes.
-
-Creating a Pull Request does not authorize merging it.
-
-Do not merge without explicit approval from the project owner.

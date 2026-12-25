@@ -1,120 +1,42 @@
 # AI Development Template
 
-A reusable foundation for structured, AI-assisted software development.
+A reusable foundation for structured, AI-assisted software development. It provides agent rules, short workflows, documentation templates and GitHub templates for any type of software project.
 
-This repository provides a standardized development workflow, documentation structure, and set of guidelines for working with AI coding agents.
+AI agents support the implementation. The project owner decides on requirements, architecture, approvals and merges.
 
-The template is designed to support different types of software projects, including web applications, backend systems, Python applications, automation tools, and general software development.
+## Getting Started
 
----
+### New project
 
-## 1. Purpose
+1. Create a new repository from this template.
+2. Ask your agent to follow `.ai/workflows/INITIALIZE_PROJECT.md`.
 
-The goal is to establish a consistent and maintainable development process in which AI agents support implementation while the project owner retains control over architecture, requirements, and approvals.
+### Existing project
 
-The system is based on the following principles:
+1. Give your agent access to this template and to your repository.
+2. Ask it to follow `.ai/workflows/ADOPT_EXISTING_PROJECT.md`.
 
-- Structured, incremental development
-- Analysis before implementation
-- Planning before code changes
-- Explicit approval before implementation
-- Consistent architecture and coding standards
-- Documented decisions and changes
-- Continuous quality assurance
+## Workflow
 
-AI agents are development assistants, not autonomous project owners.
+`AGENTS.md` is the single source for all agent rules, including which changes count as small or large.
 
----
+- **Small change:** implement on a branch, verify, report.
+- **Large change:** analyze and plan (`.ai/workflows/PLAN.md`), wait for approval, implement, review (`.ai/workflows/REVIEW.md`), report.
 
-## 2. Core Workflow
+Tasks, ideas and milestones are tracked in GitHub Issues and Milestones.
 
-Every development task follows the same standard process:
-
-1. **Define** – Describe the task and expected outcome.
-2. **Analyze** – Examine the existing codebase and relevant documentation.
-3. **Plan** – Create a concrete implementation plan.
-4. **Approve** – Obtain explicit approval from the project owner.
-5. **Implement** – Execute the approved plan.
-6. **Verify** – Run relevant tests and quality checks.
-7. **Document** – Record relevant changes and results.
-
-No implementation may begin before explicit approval of the implementation plan.
-
----
-
-## 3. Repository Structure
+## Repository Structure
 
 ```text
-.github/       GitHub templates and automation
-.ai/           AI workflows and reusable templates
-docs/          Project documentation and planning
-src/           Application source code (created during project initialization)
-tests/         Automated tests (created during project initialization)
-CLAUDE.md      Claude-specific project instructions
-AGENTS.md      General AI agent instructions
-README.md      Repository overview
+AGENTS.md              Rules for all AI agents
+CLAUDE.md              Imports AGENTS.md for Claude
+.ai/workflows/         Initialize, adopt, plan and review
+.ai/templates/         Template for Architecture Decision Records
+.github/               Issue and pull request templates, CI example
+docs/                  Project documentation
+  PROJECT_OVERVIEW.md        Purpose, non-goals and terminology
+  ARCHITECTURE.md            Technical architecture
+  DEVELOPMENT_GUIDELINES.md  Code standards
+  decisions/                 Architecture Decision Records
+src/, tests/           Created during project initialization
 ```
-
-Project-specific directories and documentation may be added as required.
-
----
-
-## 4. Documentation
-
-The `docs/` directory contains the central project documentation.
-
-| Document                  | Purpose                               |
-| ------------------------- | ------------------------------------- |
-| PROJECT_OVERVIEW.md       | Project goals, scope and requirements |
-| ARCHITECTURE.md           | Technical architecture and structure  |
-| DEVELOPMENT_GUIDELINES.md | Coding and development standards      |
-| AI_WORKFLOW.md            | Standard workflow for AI agents       |
-| ROADMAP.md                | Planned development milestones        |
-| BACKLOG.md                | Open tasks and future improvements    |
-| decisions/                | Architecture Decision Records         |
-| modules/                  | Module docs (added at initialization) |
-
-Additional guidelines may be added depending on the project type.
-
----
-
-## 5. AI Agent Guidelines
-
-All AI agents working on the repository must:
-
-- Read and respect the project documentation.
-- Analyze existing code before proposing changes.
-- Avoid unnecessary refactoring.
-- Follow the defined implementation and approval workflow.
-- Keep changes limited to the approved scope.
-- Report uncertainties and potential risks.
-- Verify changes before declaring a task complete.
-- Update relevant documentation when necessary.
-
-The project owner retains final authority over implementation decisions and merges.
-
----
-
-## 6. Project Initialization
-
-When using this repository as a template:
-
-1. Create a new repository from the template.
-2. Define the project purpose and scope.
-3. Configure the project-specific documentation.
-4. Define the technical architecture.
-5. Select the relevant development guidelines.
-6. Configure the AI agent instructions.
-7. Establish the initial roadmap and backlog.
-
-The universal development workflow remains consistent across projects.
-
----
-
-## 7. Development Philosophy
-
-The objective is not to maximize the amount of code generated by AI.
-
-The objective is to build reliable, understandable, maintainable software through controlled and incremental development.
-
-Every change should have a clear purpose, a defined scope, and a verifiable result.

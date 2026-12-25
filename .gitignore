@@ -72,8 +72,7 @@ __pycache__/
 venv/
 ENV/
 
-# .NET
-bin/
+# .NET (.NET projects should also add bin/)
 obj/
 
 # ==========================================
@@ -117,14 +116,6 @@ temp/
 *.sqlite3
 *.db
 *.db-journal
-
-# ==========================================
-# Generated Files
-# ==========================================
-
-*.generated.*
-*.min.js
-*.min.css
 
 # ==========================================
 # Local Tool State

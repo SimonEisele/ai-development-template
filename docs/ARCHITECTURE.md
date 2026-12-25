@@ -182,16 +182,9 @@ See `.ai/templates/ADR_TEMPLATE.md`.
 
 ## 12. Architecture Change Policy
 
-Before making significant architectural changes, the AI agent must:
+Architectural changes are large changes: follow the approval rules in `AGENTS.md` and plan them with `.ai/workflows/PLAN.md`.
 
-1. Analyze the existing architecture.
-2. Identify affected components and dependencies.
-3. Explain the proposed change and its consequences.
-4. Present alternatives where appropriate.
-5. Create an implementation plan.
-6. Wait for explicit approval.
-
-The architecture document must be updated after approved architectural changes have been implemented and verified.
+The architecture document must be updated after architectural changes have been implemented and verified.
 
 ## 13. Maintenance
 

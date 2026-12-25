@@ -18,6 +18,8 @@ These guidelines apply independently of programming language or technology.
 
 Technology-specific rules must be documented separately.
 
+Which changes need approval is defined only in `AGENTS.md`.
+
 ---
 
 ## 2. General Development Principles
@@ -77,7 +79,7 @@ Guidelines:
 
 Do not reorganize the entire project simply to achieve a preferred folder structure.
 
-Existing architecture takes precedence unless a change is explicitly approved.
+Existing architecture takes precedence over personal preference.
 
 ---
 
@@ -181,8 +183,6 @@ Before proposing a new dependency:
 4. Consider security and compatibility.
 5. Explain why the dependency is necessary.
 
-Installing, removing, or upgrading dependencies requires explicit project owner approval.
-
 Avoid unnecessary dependency updates during unrelated tasks.
 
 ---
@@ -201,8 +201,6 @@ Guidelines:
 - Maintain consistency between development and production environments.
 
 Never commit passwords, API keys, access tokens, or other secrets.
-
-Changes to deployment or environment configuration require appropriate approval.
 
 ---
 
@@ -269,7 +267,7 @@ Guidelines:
 - Keep dependencies reasonably maintained.
 - Follow relevant platform security recommendations.
 
-Security-sensitive changes require particular care and explicit approval.
+Security-sensitive changes require particular care.
 
 Never introduce security shortcuts to simplify implementation.
 
@@ -285,15 +283,14 @@ Before refactoring:
 - Understand the affected functionality.
 - Evaluate the scope.
 - Define verification criteria.
-- Obtain explicit approval.
 
 Guidelines:
 
 - Refactor incrementally.
 - Avoid mixing unrelated features with refactoring.
-- Preserve public interfaces unless changes are approved.
+- Preserve public interfaces unless changing them is part of the task.
 - Verify existing functionality after changes.
-- Remove obsolete code only when its removal is within the approved scope.
+- Remove obsolete code only when its removal is part of the task.
 
 Do not refactor code merely because another style is preferred.
 
@@ -329,8 +326,6 @@ When working with APIs, databases, external services, or hardware interfaces:
 - Avoid unnecessary interface changes.
 - Keep integration logic isolated where appropriate.
 
-Changes to public interfaces or external integrations require explicit approval.
-
 ---
 
 ## 16. Code Review Standards
@@ -349,8 +344,6 @@ Before presenting changes for review, inspect the implementation for:
 - Documentation gaps
 
 Review the complete Git diff, not only the newly created code.
-
-The final implementation must remain consistent with the approved plan.
 
 ---
 

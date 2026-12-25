@@ -22,6 +22,12 @@ Workflows are used to automate recurring development tasks such as:
 6. Workflows should use explicitly defined permissions.
 7. Third-party actions should be used carefully and pinned to trusted versions or commit SHAs where appropriate.
 
+## Example Workflow
+
+`tests.yml.example` runs setup, lint and tests on pushes to `main` and on pull requests. GitHub ignores it because of the `.example` ending, so it does not run in the template itself.
+
+To use it, rename it to `tests.yml` and replace the placeholders with the commands from `AGENTS.md`. Add a setup step for your language if needed. The job fails until all placeholders are replaced.
+
 ## Project-Specific Configuration
 
 The actual checks depend on the project's technology stack.
@@ -42,7 +48,6 @@ Before modifying GitHub Actions workflows:
 1. Inspect the existing workflows.
 2. Understand their triggers, permissions, and side effects.
 3. Identify required secrets and dependencies.
-4. Explain proposed changes.
-5. Obtain explicit approval before implementation.
+4. Follow the approval rules in `AGENTS.md`; CI changes are large changes.
 
 Workflow changes must be reviewed carefully because they can execute code automatically in the repository.

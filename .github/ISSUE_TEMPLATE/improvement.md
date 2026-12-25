@@ -2,7 +2,7 @@
 name: Improvement
 about: Suggest an improvement to existing functionality or architecture
 title: "[IMPROVEMENT] "
-labels: improvement
+labels: enhancement
 assignees: ""
 ---
 
@@ -69,26 +69,3 @@ The improvement is considered complete when:
 **Additional Notes:**
 
 [Other relevant information.]
-
----
-
-## AI Agent Instructions
-
-When analyzing this improvement:
-
-1. Inspect the existing implementation.
-2. Identify weaknesses and their underlying causes.
-3. Evaluate possible improvement approaches.
-4. Consider maintainability, performance, reliability, and usability.
-5. Identify affected components and potential side effects.
-6. Prepare a concrete implementation plan.
-7. Define verification criteria.
-8. Present the plan for approval.
-
-Preserve existing functionality unless a change is explicitly approved.
-
-Do not refactor unrelated code or expand the scope without approval.
-
-Do not modify files before explicit approval.
-
-Follow `docs/AI_WORKFLOW.md` and `AGENTS.md`.
