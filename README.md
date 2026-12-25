@@ -40,3 +40,7 @@ docs/                  Project documentation
   decisions/                 Architecture Decision Records
 src/, tests/           Created during project initialization
 ```
+
+## License
+
+This template is available under the MIT License, see `LICENSE`.
