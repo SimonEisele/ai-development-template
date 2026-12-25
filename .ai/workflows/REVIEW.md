@@ -4,10 +4,12 @@
 
 Perform a structured and critical review of implemented changes.
 
+Small changes (see `AGENTS.md`) have no plan. Compare them with the task or issue instead.
+
 The purpose is to identify:
 
 - Functional defects.
-- Deviations from the approved implementation plan.
+- Deviations from the approved plan or the task.
 - Architectural inconsistencies.
 - Security vulnerabilities.
 - Performance problems.
@@ -24,7 +26,7 @@ Do not assume that implementation is correct simply because it was completed suc
 Before starting the review:
 
 - [ ] The implementation phase has been completed.
-- [ ] The approved implementation plan is available.
+- [ ] The approved plan or, for a small change, the task is available.
 - [ ] The actual changes can be inspected.
 - [ ] Relevant project documentation has been reviewed.
 
@@ -238,10 +240,8 @@ If corrections are required:
 
 1. Present the findings.
 2. Explain the required changes.
-3. Identify whether the corrections are within the original approved scope.
-4. Request additional approval if the corrections exceed that scope.
-5. Apply approved corrections.
-6. Repeat the relevant verification and review steps.
+3. Apply corrections within the original scope. For anything beyond it, follow the approval rules in `AGENTS.md`.
+4. Repeat the relevant verification and review steps.
 
 Do not silently expand the implementation scope during review.
 

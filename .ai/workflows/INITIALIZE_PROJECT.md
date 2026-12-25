@@ -19,7 +19,6 @@ The AI agent must:
 - Avoid inventing requirements, technologies, or architectural decisions.
 - Identify missing information and unresolved questions.
 - Keep the initialization process transparent.
-- Obtain approval before making changes.
 
 ## 3. Phase 1 – Repository Inspection
 
@@ -41,9 +40,6 @@ Read at least:
 - `docs/PROJECT_OVERVIEW.md`
 - `docs/ARCHITECTURE.md`
 - `docs/DEVELOPMENT_GUIDELINES.md`
-- `docs/AI_WORKFLOW.md`
-- `docs/ROADMAP.md`
-- `docs/BACKLOG.md`
 
 Do not overwrite existing project information.
 
@@ -77,6 +73,13 @@ Determine the following information:
 - Known technical requirements
 - Testing requirements
 
+### Hard Constraints and License
+
+Ask the project owner:
+
+- What must never happen, regardless of any plan or approval?
+- Which license applies to the project?
+
 ### Open Questions
 
 Collect all information that is missing, ambiguous, or requires a decision.
@@ -107,11 +110,7 @@ Clearly distinguish between:
 
 ## 6. Phase 4 – Approval
 
-Present the initialization plan to the project owner.
-
-Wait for explicit approval before changing files.
-
-Approval must clearly identify the scope of authorized changes.
+Project initialization is a large change as defined in `AGENTS.md`. Present the plan and wait for approval.
 
 Approval of project initialization does not authorize:
 
@@ -120,8 +119,6 @@ Approval of project initialization does not authorize:
 - Changing existing application logic.
 - Making unapproved architectural decisions.
 - Deploying the application.
-
-If additional decisions become necessary, stop and request approval.
 
 ## 7. Phase 5 – Project Documentation
 
@@ -143,15 +140,9 @@ Replace generic template descriptions with:
 
 Document:
 
-- Project purpose.
-- Problem and motivation.
-- Goals and non-goals.
-- Target users.
-- Requirements.
-- Main features.
-- Constraints.
+- Purpose, including target users and the problem being solved.
+- Non-goals.
 - Terminology.
-- Open questions.
 
 ### docs/ARCHITECTURE.md
 
@@ -167,25 +158,19 @@ Keep universal guidelines.
 
 Add or reference technology-specific guidelines where necessary.
 
-### docs/ROADMAP.md
+### AGENTS.md
 
-Create an initial roadmap based on confirmed goals and priorities.
+Fill in the Project and Commands sections with confirmed information. Enter the hard constraints named by the project owner, or remove the example if there are none. Run each command that is safe locally.
 
-Do not treat roadmap entries as implementation approval.
+Keep the remaining rules unchanged unless the project owner asks for a change. `CLAUDE.md` only imports this file and stays as it is.
 
-### docs/BACKLOG.md
+### LICENSE
 
-Collect known ideas, features, improvements, and unresolved tasks.
+Keep, replace or delete the file according to the project owner's answer. If it is kept, check the copyright line.
 
-Use GitHub Issues as the source of truth for individual actionable tasks.
+### Tasks and Milestones
 
-### CLAUDE.md and AGENTS.md
-
-Preserve all universal agent rules.
-
-Add project-specific instructions only where necessary.
-
-Do not weaken or override approval requirements.
+Propose GitHub Issues and Milestones for known tasks, ideas and open questions.
 
 ## 8. Phase 6 – Technical Initialization
 
@@ -198,13 +183,13 @@ Examples:
 - Build configuration.
 - Test configuration.
 - Formatting and linting.
-- CI/CD workflows.
+- CI/CD workflows, starting from `.github/workflows/tests.yml.example`.
 - Environment variable examples.
 - Development scripts.
 
 Do not introduce unnecessary tools or dependencies.
 
-Explain all proposed technical changes and obtain approval before applying them.
+Include all proposed technical changes in the initialization plan.
 
 ## 9. Phase 7 – Verification
 
@@ -253,6 +238,4 @@ Project initialization establishes the foundation for development.
 
 It does not authorize implementation of application functionality.
 
-All future development tasks must follow the standard workflow:
-
-Analysis → Planning → Approval → Implementation → Verification → Documentation.
+All later tasks follow the rules in `AGENTS.md`.

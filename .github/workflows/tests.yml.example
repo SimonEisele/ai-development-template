@@ -1,0 +1,25 @@
+# Example only: rename to tests.yml and replace all [placeholders].
+name: Tests
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  tests:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v6
+
+      - name: Setup
+        run: "[setup command]"
+
+      - name: Lint
+        run: "[lint command]"
+
+      - name: Tests
+        run: "[test command]"
