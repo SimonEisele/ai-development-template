@@ -73,6 +73,13 @@ Determine the following information:
 - Known technical requirements
 - Testing requirements
 
+### Hard Constraints and License
+
+Ask the project owner:
+
+- What must never happen, regardless of any plan or approval?
+- Which license applies to the project?
+
 ### Open Questions
 
 Collect all information that is missing, ambiguous, or requires a decision.
@@ -153,9 +160,13 @@ Add or reference technology-specific guidelines where necessary.
 
 ### AGENTS.md
 
-Fill in the Project, Commands and Hard constraints sections with confirmed information. Ask the project owner what must never happen. Run each command that is safe locally.
+Fill in the Project and Commands sections with confirmed information. Enter the hard constraints named by the project owner, or remove the example if there are none. Run each command that is safe locally.
 
 Keep the remaining rules unchanged unless the project owner asks for a change. `CLAUDE.md` only imports this file and stays as it is.
+
+### LICENSE
+
+Keep, replace or delete the file according to the project owner's answer. If it is kept, check the copyright line.
 
 ### Tasks and Milestones
 

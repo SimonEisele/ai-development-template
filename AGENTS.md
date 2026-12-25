@@ -13,11 +13,12 @@
 - Lint / build: `[command]`
 
 ## Hard constraints
-These apply to every task. No plan or approval overrides them; only the project
-owner can change this section. If a task would touch one, stop and explain.
-- Never commit secrets or credentials.
-- [project-specific, e.g. never trade with real money, never write to the
-  production database]
+- [e.g. Never trade with real money; use demo accounts only.]
+- Never commit secrets or personal data.
+
+These apply to every task, small or large. No plan or approval overrides them;
+only the project owner can change this section. If a task would touch one, stop
+and explain. If a project has no additional constraints, remove the example.
 
 ## Approval
 **Small** – fixes, text, styling, tests, docs with a limited, easily
@@ -44,10 +45,12 @@ If unsure, treat it as large. If a small task grows, stop and plan.
 - Never work directly on `main`. Use `feat/`, `fix/` or `chore/` branches.
 - Commits on the task branch are allowed. Push and open PRs only when asked.
 - Never merge, force-push or discard changes you did not make.
+- In cloud sessions, warn the owner before ending with unpushed work.
 
 ## Done
 Run the tests and lint, review the full diff, update affected docs. Then report
 briefly: what changed, which checks ran with what result, what is still open.
+Name checks you could not run and explain how the owner can run them.
 
 ## Read when relevant
 - Architecture: `docs/ARCHITECTURE.md`
