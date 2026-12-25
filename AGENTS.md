@@ -12,6 +12,13 @@
 - Test: `[command]`
 - Lint / build: `[command]`
 
+## Hard constraints
+These apply to every task. No plan or approval overrides them; only the project
+owner can change this section. If a task would touch one, stop and explain.
+- Never commit secrets or credentials.
+- [project-specific, e.g. never trade with real money, never write to the
+  production database]
+
 ## Approval
 **Small** – fixes, text, styling, tests, docs with a limited, easily
 reversible effect: implement directly on a branch, then report.

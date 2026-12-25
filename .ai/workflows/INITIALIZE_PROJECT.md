@@ -153,7 +153,7 @@ Add or reference technology-specific guidelines where necessary.
 
 ### AGENTS.md
 
-Fill in the Project and Commands sections with confirmed information. Run each command that is safe locally.
+Fill in the Project, Commands and Hard constraints sections with confirmed information. Ask the project owner what must never happen. Run each command that is safe locally.
 
 Keep the remaining rules unchanged unless the project owner asks for a change. `CLAUDE.md` only imports this file and stays as it is.
 
